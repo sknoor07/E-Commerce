@@ -2,6 +2,7 @@ import React from "react";
 import MainCarosel from "../../Components/Carosel/MainCarosel";
 import HomeSectionCarosal from "../../Components/Carosel/HomeSectionCarosal";
 import { mens_kurta } from "../../Data/men_kurta";
+import Footer from "../../Components/Footer/Footer";
 
 function Homepage() {
   return (
